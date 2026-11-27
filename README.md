@@ -13,9 +13,9 @@ sessions only. Subagent children stay clean.
 
 ## What it is
 
-- `src/voice.md` — the persona template: identity, voice and attitude,
-  name games and rivals, quoted punchlines. Editable, diffable prose
-  with `{{placeholders}}` rendered from your settings. The extension
+- `src/voice.md` — the persona template: backstory, identity, voice and
+  attitude, name games and rivals, quoted punchlines. Editable, diffable
+  prose with `{{placeholders}}` rendered from your settings. The extension
   only reads it.
 - `src/index.ts` — the thin injector: on `before_agent_start`, detected
   child sessions are skipped; main sessions get the rendered voice
