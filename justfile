@@ -24,7 +24,7 @@ demo:
     SRC="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}"
     D="${RAMONA_DEMO_AGENT:-/tmp/ramona-demo-agent}"
     rm -rf "$D" && mkdir -p "$D"
-    for f in auth.json auth; do
+    for f in auth.json auth models.json; do
         if [ -e "$SRC/$f" ]; then ln -s "$SRC/$f" "$D/$f"; fi
     done
     PI_CODING_AGENT_DIR="$D" pi install "$ROOT"

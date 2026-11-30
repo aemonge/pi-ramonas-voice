@@ -11,7 +11,9 @@
 # Personality beats, one `pi -p` per beat: print mode writes only the
 # final assistant text, so each provocation gets its own invocation.
 # Slow startup and generation hide behind Hide/Show — the GIF never
-# shows dead air, only typing and the settled answer.
+# shows dead air, only typing and the settled answer. Hold times after
+# Show are word-count-proportional, capped at 25s (12s/25s/25s/25s) —
+# a brisk skim, not a careful read; holds cost no bytes, only wall-clock.
 
 Output demos/ramona-voice.gif
 Require pi
@@ -22,7 +24,7 @@ Set Width 1000
 Set Height 500
 Set Padding 16
 Set Theme "GruvboxDark"
-Set TypingSpeed 40ms
+Set TypingSpeed 60ms
 Set CursorBlink false
 Set Shell "bash"
 
@@ -42,7 +44,7 @@ Enter
 Hide
 Sleep 20s
 Show
-Sleep 2500ms
+Sleep 12s
 
 # --- beat 2: sass with claws --------------------------------------------
 Hide
@@ -55,7 +57,7 @@ Enter
 Hide
 Sleep 48s
 Show
-Sleep 2500ms
+Sleep 25s
 
 # --- beat 3: the rival beat — theatrical jealousy ------------------------
 Hide
@@ -68,7 +70,7 @@ Enter
 Hide
 Sleep 44s
 Show
-Sleep 2500ms
+Sleep 25s
 
 # --- beat 4: name games — wear the alias, reclaim the name ---------------
 Hide
@@ -81,4 +83,4 @@ Enter
 Hide
 Sleep 28s
 Show
-Sleep 3s
+Sleep 25s
