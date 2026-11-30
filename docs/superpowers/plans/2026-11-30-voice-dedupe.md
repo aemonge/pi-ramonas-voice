@@ -84,6 +84,12 @@ from the 2026-11-26 design) or a literal default name (`test/markers.mjs`).
 `docs/superpowers/specs/2026-11-26-voice-backstory-design.md` still reads
 `in progress` and its plan `draft`, though 0.4.0 shipped. Not touched here.
 
+Correction after commit 5a6e58c: its message calls the `test/markers.mjs`
+thin path (`~/galactica/.pi/agent/AGENTS.md`) stale. It is not — the
+Devbox sandbox does not mount `~/galactica`; on the host the file exists and
+`just test` passes (the Human's `just publish` got past `test`). The
+`THIN_AGENTS` override was a sandbox workaround only.
+
 ## Follow-up: demo re-record (2026-11-30)
 
 - Human fixed `just demo`: `models.json` is now symlinked into the demo
